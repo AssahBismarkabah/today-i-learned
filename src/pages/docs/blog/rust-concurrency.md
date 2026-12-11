@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Rust concurrency with Mandelbrot Set
+title: Exploring Concurrency in Rust with the Mandelbrot Set
 date: 2023-01-07
-description: Exploring concurrency in Rust programming.
+description: How Rust's ownership rules make concurrent code safe, using a Mandelbrot set renderer as the example.
 category: technical
 tags: ["rust", "concurrency", "programming"]
 ---

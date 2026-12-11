@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Context Is What Makes Code Review Work
+title: Why AI Code Reviewers Get Ignored, and How Snif Uses Context
 date: 2026-04-01
-description: AI code review is a systems problem, not a prompt problem. Here is how I built Snif to stay useful.
+description: Why teams switch off AI code review tools, and how I built Snif around repository context, precision and stable comments to avoid that.
 category: technical
 tags: ["ai", "code-review", "rust", "tooling", "developer-experience"]
 ---

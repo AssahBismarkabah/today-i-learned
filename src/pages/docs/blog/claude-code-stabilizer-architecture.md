@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Stabilize Claude Code for Open-Weight Models
+title: Stabilizing Claude Code on Open-Weight Models with a LiteLLM Proxy
 date: 2026-04-12
-description: A three-layer proxy stack to keep Claude Code stable when routing through LiteLLM to open-weight models.
+description: A three-layer proxy setup that keeps Claude Code stable when it routes through LiteLLM to open-weight models like DeepSeek and Qwen.
 category: technical
 tags: ["ai", "tooling", "litellm", "architecture", "claude-code"]
 ---

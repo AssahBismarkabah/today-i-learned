@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Streams, Parallelism, and the Quest for Speed
+title: Java Streams and Parallelism in Practice
 date: 2025-12-16
-description: A pragmatic exploration of Java streams and parallelism.
+description: How Java streams work, when parallel streams speed things up, and when they don't.
 category: technical
 tags: ["java", "concurrency", "performance"]
 ---

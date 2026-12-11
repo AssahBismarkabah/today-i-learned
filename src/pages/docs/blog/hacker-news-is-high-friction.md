@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Hacker News Is High Friction
+title: Building Decidel, an AI-Assisted Hacker News Reader
 date: 2026-04-01
-description: HN is the best signal source in tech. Reading it shouldn't cost an hour.
+description: How I built Decidel, a Hacker News reader that summarizes threads and filters out the topics you don't want to see.
 category: technical
 tags: ["hacker-news", "ios", "ai", "decidel", "tooling"]
 ---

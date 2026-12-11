@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: The Chat App Is the Last Thing That Matters
+title: Agent Control Planes vs. Chat Apps
 date: 2026-09-01
-description: Teams, Slack, Discord, a custom GUI. People keep asking where agents should live. The control plane is a different thing, and it isn't a surface.
+description: Why the layer that dispatches, verifies and hands off agent work is separate from the chat app where requests arrive.
 category: technical
 tags: ["agents", "orchestration", "ai", "software-engineering"]
 ---

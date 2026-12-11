@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Every Company Will Run Its Own Team of Agents
+title: Introducing dac-plane, an Open Control Plane for Agent Products
 date: 2026-11-11
-description: Building a product where agents do real work is mostly plumbing today. dac-plane is an open foundation for it, so you bring your UI, your tools and your runtimes, and keep a trace of everything.
+description: Why I started dac-plane, what it takes to build a product where agents do real work, and how one task moves through it.
 category: technical
 tags: ["agents", "orchestration", "ai", "software-engineering", "architecture"]
 ---

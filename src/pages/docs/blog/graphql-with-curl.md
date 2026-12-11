@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: How to use cURL to interact with GraphQL APIs.
+title: How to Query GraphQL APIs with cURL
 date: 2023-01-05
-description: How to use cURL to interact with GraphQL APIs.
+description: How to run GraphQL queries from the command line with curl and jq, using the GitHub GraphQL API as the example.
 category: technical
 tags: ["graphql", "api", "cli"]
 ---

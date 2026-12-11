@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: The Codebase Is the Prompt
+title: How Your Codebase Shapes What Coding Agents Write
 date: 2026-11-16
-description: The constraints in your repository decide what agents write, long before any prompt does.
+description: Why the patterns and constraints in a repository shape what coding agents write more than the prompt does, and where to put those constraints.
 category: technical
 tags: ["agents", "software-engineering", "code-quality", "verification"]
 ---

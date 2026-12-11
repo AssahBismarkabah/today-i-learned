@@ -1,15 +1,15 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Solving the Context Problem - A Local RAG System for Code
+title: Building a Local RAG System for Semantic Code Search
 date: 2025-11-01
-description: Building Local Semantic Code Search - 11ms Queries Across 7,620 Files
+description: How I built local semantic code search with a RAG system that answers queries in 11 ms across 7,620 files, and the memory leak I had to fix along the way.
 category: technical
 tags: ["ai", "rag", "mcp", "tooling", "llm"]
 ---
 
 
 
-# Solving the Context Problem: A Local RAG System for Code
+# Building a Local RAG System for Semantic Code Search
 
 Yesterday I was using [Kilocode](https://kilocode.ai/) to help refactor some authentication code in a 7,620-file Java codebase. The AI agent kept giving me generic advice because it couldn't see the actual implementation patterns in the project or some constraints. I could paste in a few files, but then I'd hit the context limit. Paste in more, and earlier files would fall out of context. The fundamental problem: **you can't fit an entire codebase into an LLM's context window.**
 

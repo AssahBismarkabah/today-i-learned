@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Deploying Python web apps as AWS Lambda functions
+title: Deploying Python Web Apps as AWS Lambda Functions
 date: 2023-01-03
-description: Guide to deploying Python web applications.
+description: How to deploy a Python function to AWS Lambda with the AWS CLI and expose it through a Function URL.
 category: technical
 tags: ["python", "aws", "serverless", "deployment"]
 ---

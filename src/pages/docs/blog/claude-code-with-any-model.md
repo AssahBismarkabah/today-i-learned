@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Using Claude Code with any model
+title: Using Claude Code with Any Model Through a Local Proxy
 date: 2026-03-26
-description: Claude Code's toolset works with non-Anthropic models through a local proxy. Here's the setup, the bug, and the tradeoffs.
+description: How to run Claude Code against non-Anthropic models through a local LiteLLM proxy, and the bugs and errors I hit setting it up.
 category: technical
 tags: ["ai", "tooling", "litellm", "claude-code", "developer-experience"]
 ---

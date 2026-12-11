@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: jq Array of Array Object
+title: Working with Nested Arrays of Objects in jq
 date: 2023-01-01
-description: Example of handling arrays of array objects in jq.
+description: An example of reshaping nested arrays of objects with jq.
 category: technical
 tags: ["jq", "json", "cli"]
 ---

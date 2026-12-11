@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Programmatically Access Postgres
+title: Accessing Postgres Programmatically from Your Application
 date: 2023-01-02
-description: How to access Postgres programmatically from your application.
+description: How to export a Postgres database to SQLite with db-to-sqlite and run it from GitHub Actions.
 category: technical
 tags: ["postgres", "database", "devops", "github-actions"]
 ---

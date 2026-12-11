@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Mastering Keycloak Configuration with GitOps and keycloak-config-cli
+title: Managing Keycloak Configuration with GitOps and keycloak-config-cli
 date: 2025-06-03
-description: Automated IAM Configuration with Git and keycloak-config-cli
+description: How to manage Keycloak configuration from Git with keycloak-config-cli instead of clicking through the admin console.
 category: technical
 tags: ["keycloak", "security", "devops", "gitops"]
 ---

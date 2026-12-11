@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: How to retrieve a GraphQL schema from an endpoint.
+title: How to Retrieve a GraphQL Schema from an Endpoint
 date: 2023-01-04
-description: How to retrieve a GraphQL schema from an endpoint.
+description: How to fetch a GraphQL endpoint's schema as JSON with an introspection query.
 category: technical
 tags: ["graphql", "api"]
 ---

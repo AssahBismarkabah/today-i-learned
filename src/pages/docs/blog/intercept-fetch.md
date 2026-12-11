@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: intercept fetch requests in JavaScript
+title: How to Intercept Fetch Requests in JavaScript
 date: 2023-01-06
-description: How to intercept fetch requests in JavaScript.
+description: A minimal service worker that intercepts fetch requests to a path and returns its own response.
 category: technical
 tags: ["javascript", "web", "service-workers"]
 ---

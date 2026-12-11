@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: AI coding agents and the cloud provider gap
+title: Connecting Desktop AI Coding Agents to Cloud Provider Auth
 date: 2026-03-15
-description: Desktop AI coding agents don't work with cloud provider auth. A local proxy fixes all of them at once.
+description: Why desktop AI coding agents fail with cloud provider credentials like AWS Bedrock, and how a local translation proxy makes them work.
 category: technical
 tags: ["ai", "tooling", "litellm", "developer-experience"]
 ---

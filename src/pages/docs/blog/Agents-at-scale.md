@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: A Sandbox Is Not an Agent Runtime
+title: What an Agent Runtime Needs Beyond a Sandbox
 date: 2026-06-01
-description: A sandbox gives an agent a machine. The runtime gives it identity, state, approvals, logs, and recovery.
+description: What I learned testing coding agents in cloud sandboxes, and the identity, state, approvals, logs and recovery a runtime has to add on top.
 category: technical
 tags: ["ai", "agents", "sandboxing", "software-engineering"]
 ---

@@ -1,13 +1,13 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Windows ONNX Runtime Linking Errors
+title: Fixing LNK2019 Errors with ONNX Runtime in Rust on Windows CI
 date: 2026-01-30
-description: Solving LNK2019 errors when building Rust projects with ONNX Runtime on Windows CI.
+description: How I fixed LNK2019 linker errors when building a Rust project with ONNX Runtime on Windows CI, caused by a C runtime mismatch.
 category: technical
 tags: ["rust", "ci", "windows", "debugging"]
 ---
 
-# Windows ONNX Runtime Linking Errors: A CI Debugging Story
+# Fixing LNK2019 Errors with ONNX Runtime in Rust on Windows CI
 
 I was setting up a [GitHub Actions](https://github.com/features/actions) pipeline for a Rust project that uses [`fastembed`](https://github.com/Anush008/fastembed-rs) for embedding generation. Linux and macOS built fine. Windows? Not so much.
 

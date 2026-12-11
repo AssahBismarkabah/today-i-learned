@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Spikes Are for Technical Bets
+title: Using Spikes to Settle Snif's Architecture Questions
 date: 2026-05-14
-description: Storage needed numbers. The reviewer needed a phase constraint.
+description: How two spikes settled where Snif's repository context should live and how its reviewer should run.
 category: technical
 tags: ["architecture", "ai", "snif"]
 ---

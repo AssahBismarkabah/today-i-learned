@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: Factory Droid with Any OpenAI-Compatible Endpoint
+title: Running Factory Droid with Any OpenAI-Compatible Endpoint
 date: 2026-04-10
-description: Use LiteLLM as a local proxy to run Factory droid with any OpenAI-compatible model endpoint.
+description: Step-by-step setup for running Factory droid with any OpenAI-compatible model through a local LiteLLM proxy.
 category: technical
 tags: ["ai", "tooling", "litellm", "developer-experience"]
 ---

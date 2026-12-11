@@ -1,8 +1,8 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: More Agents Is Not All You Need
+title: Testing Whether More Agents Improve Code Generation
 date: 2026-03-17
-description: A Google Research paper tested 180 agent configurations and found multi-agent systems average -3.5% performance. I tested it on code generation and got a different result.
+description: A Google Research study found multi-agent systems average -3.5% performance across 180 configurations. I tested the claim on code generation and got a different result.
 category: ai
 tags: ["agents", "multi-agent-systems", "architecture"]
 ---
