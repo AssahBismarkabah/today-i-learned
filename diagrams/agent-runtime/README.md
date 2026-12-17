@@ -14,7 +14,7 @@ Working directory for the agent-runtime diagram used by the article and LinkedIn
 
 ## Export
 
-From the `astro-fap` root:
+From the repository root:
 
 ```bash
 npm run diagram:agent-runtime
