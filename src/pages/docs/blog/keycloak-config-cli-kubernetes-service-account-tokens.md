@@ -1,6 +1,6 @@
 ---
 layout: ../../../layouts/BlogPostLayout.astro
-title: "keycloak-config-cli: logging in to Keycloak with Kubernetes service account tokens"
+title: "Logging in to Keycloak with Kubernetes service account tokens"
 date: 2026-12-09
 description: Configure keycloak-config-cli to authenticate to Keycloak with a short-lived Kubernetes service account token.
 category: technical
